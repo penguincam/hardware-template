@@ -33,6 +33,7 @@
               gh
               git-cliff
               gitleaks
+              reuse
               shellcheck
             ]
             ++ linuxOnly [ orca-slicer ];

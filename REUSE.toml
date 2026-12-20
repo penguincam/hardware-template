@@ -1,0 +1,23 @@
+# Licence of every path, for REUSE 3.3. docs/LICENSING.md explains the split.
+# The last annotation that matches a path wins.
+version = 1
+
+# Tool code: everything not listed below.
+[[annotations]]
+path = "**"
+SPDX-FileCopyrightText = "2026 Jess Sullivan"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# Designs and documentation, and the files rendered from them.
+[[annotations]]
+path = [
+  "mods/**",
+  "ssot/constants/**",
+  "ssot/materials/**",
+  "ssot/generated/**",
+  "docs/**",
+  "README.md",
+  "NOTICE",
+]
+SPDX-FileCopyrightText = "2026 Jess Sullivan"
+SPDX-License-Identifier = "CERN-OHL-W-2.0"
