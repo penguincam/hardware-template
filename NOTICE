@@ -1,0 +1,44 @@
+hardware-template
+
+Copyright 2026 Jess Sullivan
+
+Licences
+
+The designs and documentation in this repository are Covered Source under
+the CERN Open Hardware Licence Version 2, Weakly Reciprocal
+(CERN-OHL-W-2.0), in LICENSE-CERN-OHL-W-2.0.txt. The tool code is under
+the GNU General Public License, version 3 or any later version
+(GPL-3.0-or-later), in LICENSE. docs/LICENSING.md and REUSE.toml list the
+paths each licence covers.
+
+Source Location
+
+https://github.com/penguincam/hardware-template
+
+Marking a Product with the Source Location
+
+This is the Notice that section 4.1 of CERN-OHL-W-2.0 refers to. A Product
+made from the Covered Source must visibly and securely display the Source
+Location above, or the Source Location of the modified Covered Source it was
+made from, in both of these places:
+
+1. In the documentation that goes with the Product, such as its manual,
+   assembly sheet or product page. Write the Source Location as text, with
+   the release, tag or commit of the design the Product was made from.
+2. On the Product itself, as moulded, engraved or printed text, a QR code
+   or a durable label. When the Product has no surface that can carry a
+   legible mark, put the mark on its packaging instead.
+
+Modifications
+
+If you Convey modified Covered Source, keep this Notice, add a Notice that
+says you modified it, with the date and a short description of the change,
+and add your own Source Location when the recipient does not receive the
+modified source. Sections 3.2 and 3.3 of CERN-OHL-W-2.0 set out these duties.
+
+Disclaimer
+
+The Covered Source and any Products are provided as is, without any
+warranty. Section 6 of CERN-OHL-W-2.0 sets out the disclaimer of warranty
+and the limit of liability. The tool code carries the disclaimer in
+sections 15 and 16 of the GPL.

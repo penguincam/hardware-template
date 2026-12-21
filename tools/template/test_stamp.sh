@@ -19,6 +19,12 @@ chk "repo renamed in just/hooks.just" grep -qx 'repo := "cam-box"' "$d/just/hook
 chk "owner defaults to penguincam" grep -qx 'org := "penguincam"' "$d/just/hooks.just"
 chk "module renamed" grep -q 'name = "cam_box"' "$d/MODULE.bazel"
 chk "README title renamed" grep -qx '# cam-box' "$d/README.md"
+chk "NOTICE title renamed" grep -qx 'cam-box' "$d/NOTICE"
+chk "NOTICE Source Location renamed" grep -qx 'https://github.com/penguincam/cam-box' "$d/NOTICE"
+chk "NOTICE keeps no template Source Location" not grep -qF 'penguincam/hardware-template' "$d/NOTICE"
+chk "LICENSING.md Source Location renamed" grep -qF '<https://github.com/penguincam/cam-box>' "$d/docs/LICENSING.md"
+chk "REUSE.toml exported" test -f "$d/REUSE.toml"
+chk "LICENSES links resolve" test -s "$d/LICENSES/CERN-OHL-W-2.0.txt" -a -s "$d/LICENSES/GPL-3.0-or-later.txt"
 chk "example mod dropped" not test -e "$d/mods/example"
 chk "mods directory kept" test -f "$d/mods/.gitattributes"
 chk "origin note written" grep -qF "intended visibility \`private\`" "$d/TEMPLATE_ORIGIN.md"
@@ -29,6 +35,7 @@ chk "no agent file exported" not test -e "$d/AGENTS.md"
 
 bash "$here/stamp.sh" other --owner someone --visibility public --keep-example --dest "$work/other" >/dev/null 2>&1
 chk "owner flag applied" grep -qx 'org := "someone"' "$work/other/just/hooks.just"
+chk "owner flag sets the NOTICE Source Location" grep -qx 'https://github.com/someone/other' "$work/other/NOTICE"
 chk "visibility recorded" grep -qF "intended visibility \`public\`" "$work/other/TEMPLATE_ORIGIN.md"
 chk "example kept on request" test -f "$work/other/mods/example/sealed_box/mod.dhall"
 
