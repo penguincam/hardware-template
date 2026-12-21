@@ -18,7 +18,7 @@ just ssot-render && just test-tools
 |---|---|
 | List recipes | `just` |
 | Render the Dhall outputs | `just ssot-render` |
-| Check freshness, manifests, order packages and licence data | `just check` |
+| Check freshness, manifests and order packages | `just check` |
 | Test the tools without Bazel or a CAD kernel | `just test-tools` |
 | Build and test everything | `just test` |
 | Export the example box for printing | `just export-print mods/example/sealed_box` |

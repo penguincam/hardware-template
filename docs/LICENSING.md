@@ -1,6 +1,6 @@
 # Licensing
 
-This repository carries two licences. Each path falls under exactly one. `REUSE.toml` records the same split in machine-readable form, and `just reuse-lint` checks it.
+This repository carries two licences. Each path falls under exactly one. `REUSE.toml` records the same split in machine-readable form. No recipe checks it.
 
 | Licence | Text | Covers |
 |---|---|---|
