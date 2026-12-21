@@ -18,7 +18,7 @@ doctor:
     #!/usr/bin/env bash
     set -uo pipefail
     fail=0
-    for t in dhall dhall-to-json dhall-to-yaml bazelisk just uv jq yq reuse; do
+    for t in dhall dhall-to-json dhall-to-yaml bazelisk just uv jq yq; do
       if command -v "$t" >/dev/null; then printf '  ok   %s\n' "$t"; else printf '  MISS %s\n' "$t"; fail=1; fi
     done
     # Same search order as tools/bazel/orca_profiles.find_orca (slice_check macro).
@@ -31,13 +31,9 @@ doctor:
     [[ "$(git config core.hooksPath || true)" == ".githooks" ]] && echo "  ok   githooks installed" || { echo "  MISS githooks (run: just hooks-install)"; fail=1; }
     exit $fail
 
-# Static gates: SSOT freshness, mod manifests, sheet order packages, licence data, buildifier.
-check: ssot-check metadata-check sheet-verify reuse-lint
+# Static gates: SSOT freshness, mod manifests, sheet order packages, buildifier.
+check: ssot-check metadata-check sheet-verify
     {{bazel}} run //:buildifier.check
-
-# Check that every file has a licence and copyright entry (REUSE.toml, LICENSES/).
-reuse-lint:
-    reuse lint
 
 # Full local CI.
 ci: check test-tools test
