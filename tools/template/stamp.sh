@@ -69,7 +69,7 @@ rename README.md "1s/^# hardware-template$/# $name/" "# $name"
 rename README.md "s#penguincam/hardware-template#$owner/$name#g; s#hardware-template-contrib#$name-contrib#g" "$owner/$name"
 rename docs/LICENSING.md "s#https://github.com/penguincam/hardware-template#https://github.com/$owner/$name#" "https://github.com/$owner/$name"
 rename NOTICE "1s/^hardware-template$/$name/" "$name"
-rename NOTICE "s#^https://github.com/penguincam/hardware-template$#https://github.com/$owner/$name#" "https://github.com/$owner/$name"
+rename NOTICE "s#^https://github.com/penguincam/hardware-template\$#https://github.com/$owner/$name#" "https://github.com/$owner/$name"
 # Bazel rebuilds the lockfile for the new module name on its first run.
 rm -f "$dest/MODULE.bazel.lock"
 
