@@ -7,7 +7,7 @@ This repository carries two licences. Each path falls under exactly one. `REUSE.
 | CERN-OHL-W-2.0 | `LICENSE-CERN-OHL-W-2.0.txt` | Designs and documentation: everything under `mods/`, `ssot/constants/`, `ssot/materials/` and `docs/`, `README.md`, `NOTICE`, and the files rendered from them (`ssot/generated/`, each mod's `.metadata.yml`, `params.json` and `params.csv`, and its STEP, STL, 3MF and DXF exports) |
 | GPL-3.0-or-later | `LICENSE` | Tool code: everything else, including `tools/`, `ssot/types/`, `ssot/render/`, `.githooks/`, `tests/`, `just/`, `justfile`, the Bazel files and `flake.nix` |
 
-`LICENSES/` holds a link to each licence text under its SPDX name, as REUSE expects. Copyright 2026 Jess Sullivan.
+`LICENSES/` holds a symbolic link to each licence text under its SPDX name. The REUSE 3.3 specification does not mention symbolic links. `reuse lint` 6.2.0 passes on this tree with the links in place, on 131 of 131 files. It fails when a link is broken or missing. Copyright 2026 Jess Sullivan.
 
 The tool code comes from an earlier private template that its copyright holder licensed under GPL-3.0-or-later. It keeps that licence. The designs and documentation in this repository are offered under CERN-OHL-W-2.0 by their copyright holder.
 
